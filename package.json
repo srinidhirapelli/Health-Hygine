@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cd health-sparkle-connect-main && npm run dev",
+    "build": "cd health-sparkle-connect-main && npm install && npm run build"
+  }
+}
